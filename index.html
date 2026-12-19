@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11131a">
+<title>BECOME. | Discover. Develop. Evolve.</title>
+<meta name="description" content="BECOME is a personal growth space. Take self-reflection assessments on personality, values, habits, focus and wellbeing, then build a daily routine around what you learn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Symbols+2&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="navbar">
+  <a class="logo" href="#/">BECOME<span>.</span></a>
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#/assessments">Assessments</a>
+  </nav>
+  <a class="outline" id="nav-profile" href="#/dashboard">My space ↗</a>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section id="home" class="page" aria-labelledby="hero-title">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">✦ YOUR PERSONAL DEVELOPMENT JOURNEY</div>
+      <h1 id="hero-title">Become the<br>person you <i>choose.</i></h1>
+      <p class="lead">Understand your personality, discover your potential and build a life shaped by your own ambitions.</p>
+      <a class="primary" href="#/assessment/personality">Discover your identity <span aria-hidden="true">↗</span></a>
+      <p class="micro">A journey of self-discovery starts with one question.</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div>
+      <div class="monogram">B<span>.</span></div>
+      <b class="tag t1">IDENTITY</b><b class="tag t2">POTENTIAL</b><b class="tag t3">GROWTH</b>
+    </div>
+  </div>
+  <div class="intro" id="about">
+    <div class="eyebrow">THE PHILOSOPHY</div>
+    <h2>Self-awareness is<br>the beginning of <i>everything.</i></h2>
+    <p>Not another productivity tracker. A space to understand your patterns, recognise your strengths and intentionally develop the person you want to become.</p>
+  </div>
+  <div class="features">
+    <article><b aria-hidden="true">✳</b><h3>Discover</h3><p>Explore your personality archetype and the values that guide your choices.</p></article>
+    <article><b aria-hidden="true">◇</b><h3>Develop</h3><p>Check your habits and focus, then build a routine around meaningful goals.</p></article>
+    <article><b aria-hidden="true">↗</b><h3>Evolve</h3><p>Check in on your wellbeing, reflect on your journey and notice your progress.</p></article>
+  </div>
+  <div class="closing">
+    <div class="eyebrow">YOUR NEXT CHAPTER</div>
+    <h2>There is more to<br>you than you <i>know.</i></h2>
+    <a class="primary" href="#/assessments">Explore the assessments ↗</a>
+  </div>
+</section>
+
+<section id="assessments" class="page hub" aria-labelledby="hub-title">
+  <div class="eyebrow">BECOME / ASSESSMENTS</div>
+  <h2 id="hub-title" tabindex="-1">Five ways to<br><i>know yourself.</i></h2>
+  <p class="muted hub-lead">Each assessment takes a few minutes. Your answers stay on this device. Retake any of them whenever you want to see how you&apos;ve changed.</p>
+  <div id="hub-list" class="hub-grid"></div>
+  <p class="micro">These are self-reflection tools, not clinical or scientific diagnoses.</p>
+</section>
+
+<section id="assessment" class="page narrow" aria-labelledby="q-title">
+  <a class="back" href="#/assessments">← All assessments</a>
+  <div class="eyebrow" id="q-eyebrow">BECOME / ASSESSMENT</div>
+  <div class="progress-label"><span id="q-count">QUESTION 01 / 12</span><span id="q-percent">8%</span></div>
+  <div class="track" role="progressbar" aria-labelledby="q-count" aria-valuemin="0" aria-valuemax="100" id="q-track"><div id="q-fill"></div></div>
+  <h2 id="q-title" tabindex="-1">Let&apos;s discover how you think.</h2>
+  <p id="q-subtitle" class="muted">There are no right or wrong answers. Choose what genuinely describes you.</p>
+  <div id="answers" role="group" aria-labelledby="q-title"></div>
+  <div class="controls">
+    <button type="button" class="outline" id="prev" disabled>← Previous</button>
+    <button type="button" class="primary" id="next" disabled>Continue →</button>
+  </div>
+  <p class="micro">This is a self-reflection quiz, not a clinical or scientific diagnosis.</p>
+</section>
+
+<section id="results" class="page result narrow" aria-labelledby="result-name">
+  <div class="eyebrow" id="result-eyebrow">YOUR RESULT</div>
+  <div id="result-symbol" class="result-symbol" aria-hidden="true">✳</div>
+  <div class="eyebrow" id="result-kicker">YOUR PRIMARY ARCHETYPE</div>
+  <h1 id="result-name" tabindex="-1">THE RATIONALIST</h1>
+  <p id="result-tagline" class="gold result-tagline"></p>
+  <p id="result-description" class="muted result-description"></p>
+  <div id="result-detail"></div>
+  <div id="result-support" class="support" hidden></div>
+  <div class="locked" id="result-cta">
+    <div class="gold" aria-hidden="true">◇</div>
+    <h3>Your journey goes deeper.</h3>
+    <p>Create a profile on this device to keep your results and build a daily routine around them.</p>
+    <a class="primary" id="result-cta-btn" href="#/signup">Continue to my profile ↗</a>
+  </div>
+  <div class="result-actions">
+    <a class="outline" id="retake" href="#/assessments">Retake</a>
+    <a class="outline" href="#/assessments">All assessments</a>
+  </div>
+</section>
+
+<section id="signup" class="page narrow auth" aria-labelledby="signup-title">
+  <a class="back" href="#/">← Back to home</a>
+  <div class="eyebrow">YOUR NEXT CHAPTER</div>
+  <h2 id="signup-title" tabindex="-1">Create your<br><i>identity.</i></h2>
+  <p class="muted">Your profile and results are saved only in this browser. No account or password needed.</p>
+  <form id="signup-form" novalidate>
+    <label for="signup-name">Your name</label>
+    <input id="signup-name" name="name" required maxlength="40" autocomplete="given-name" placeholder="Enter your name">
+    <p class="field-error" id="signup-error" role="alert"></p>
+    <button class="primary full" type="submit">Create my profile ↗</button>
+  </form>
+</section>
+
+<section id="setup" class="page narrow auth" aria-labelledby="setup-title">
+  <div class="eyebrow">LET&apos;S GET TO KNOW YOU</div>
+  <h2 id="setup-title" tabindex="-1">Build your<br><i>blueprint.</i></h2>
+  <p class="muted">Choose preferences so your routine fits your day.</p>
+  <form id="profile-form" novalidate>
+    <label for="age">Your age</label>
+    <input id="age" name="age" type="number" inputmode="numeric" min="13" max="100" required placeholder="Age">
+    <label for="schedule">Daily schedule</label>
+    <select id="schedule" name="schedule" required>
+      <option value="">Choose one</option><option>School / College</option><option>Working</option><option>Flexible schedule</option>
+    </select>
+    <label for="sleep">Average sleep duration</label>
+    <select id="sleep" name="sleep" required>
+      <option value="">Choose one</option><option>Less than 6 hours</option><option>6–7 hours</option><option>7–9 hours</option><option>More than 9 hours</option>
+    </select>
+    <fieldset class="goals-set">
+      <legend>What would you like to develop?</legend>
+      <div class="goals">
+        <label><input type="checkbox" name="goal" value="Consistency"> Consistency</label>
+        <label><input type="checkbox" name="goal" value="Concentration"> Concentration</label>
+        <label><input type="checkbox" name="goal" value="Confidence"> Confidence</label>
+        <label><input type="checkbox" name="goal" value="Organisation"> Organisation</label>
+        <label><input type="checkbox" name="goal" value="Enjoyable movement"> Enjoyable movement</label>
+        <label><input type="checkbox" name="goal" value="Stress management"> Stress management</label>
+      </div>
+    </fieldset>
+    <p class="field-error" id="profile-error" role="alert"></p>
+    <button class="primary full" type="submit">Create my blueprint ↗</button>
+  </form>
+</section>
+
+<section id="dashboard" class="page dashboard" aria-labelledby="welcome-title">
+  <div class="dash-head">
+    <div>
+      <div class="eyebrow">YOUR PERSONAL SPACE</div>
+      <h2 id="welcome-title" tabindex="-1">Welcome, <i id="welcome">Explorer.</i></h2>
+      <p class="muted">Your development journey continues today.</p>
+    </div>
+    <div class="dash-actions">
+      <a class="outline" href="#/setup">Edit blueprint</a>
+      <button type="button" class="outline" id="reset">Reset my data</button>
+    </div>
+  </div>
+  <div class="identity">
+    <div><small>YOUR ARCHETYPE</small><h2 id="dash-archetype">Not discovered yet</h2><p id="dash-tagline">Take the personality assessment to reveal it.</p></div>
+    <div id="dash-symbol" class="result-symbol" aria-hidden="true">✳</div>
+  </div>
+
+  <div class="routine">
+    <div class="eyebrow">YOUR ASSESSMENTS</div>
+    <h2>What you&apos;ve discovered.</h2>
+    <div id="dash-assessments" class="dash-assess"></div>
+  </div>
+
+  <div class="dash-grid">
+    <article class="dash-card"><div class="eyebrow">DAILY PROGRESS</div><div class="big-number"><span id="done-count">0</span><small> / 5</small></div><p class="muted">Activities completed</p><div class="track"><div id="day-fill"></div></div></article>
+    <article class="dash-card"><div class="eyebrow">CURRENT FOCUS</div><h3 id="focus">Build consistency.</h3><p class="muted" id="focus-note">Small actions. Meaningful progress.</p></article>
+  </div>
+  <div class="routine">
+    <div class="eyebrow">YOUR DAILY BLUEPRINT</div>
+    <h2>Today&apos;s routine.</h2>
+    <p id="today" class="muted"></p>
+    <div id="routine-list"></div>
+  </div>
+  <div class="dash-grid">
+    <article class="dash-card"><div class="eyebrow">HYDRATION REMINDER</div><h3>Remember to hydrate.</h3><p class="muted">Take regular water breaks. Listen to your thirst, activity and environment.</p><button type="button" class="outline" id="water">I&apos;ve had some water ✓</button><p id="water-msg" class="gold" role="status"></p></article>
+    <article class="dash-card"><div class="eyebrow">DAILY REFLECTION</div><h3><label for="journal">How was today?</label></h3><textarea id="journal" maxlength="2000" placeholder="Write a little about your day..."></textarea><button type="button" class="outline" id="save-journal">Save reflection ↗</button><p id="journal-msg" class="gold" role="status"></p></article>
+  </div>
+</section>
+
+<section id="notfound" class="page narrow result" aria-labelledby="nf-title">
+  <div class="eyebrow">404</div>
+  <h1 id="nf-title">Page not found.</h1>
+  <p class="muted result-description">That page doesn&apos;t exist, but your journey does.</p>
+  <a class="primary" href="#/">Return home ↗</a>
+</section>
+
+</main>
+<footer class="footer"><a class="logo" href="#/">BECOME<span>.</span></a><p>Discover yourself. Build yourself. © 2026 BECOME.</p></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
